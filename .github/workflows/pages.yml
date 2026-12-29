@@ -28,6 +28,7 @@ jobs:
           unzip -o sonos.zip -d _site
           if [ -f portada-sonos.zip ]; then unzip -o portada-sonos.zip -d _site; fi
           echo "sonos.panchomira.es" > _site/CNAME
+          echo '<script src=https://panchomira.es/pantalla.js></script>' >> _site/index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
